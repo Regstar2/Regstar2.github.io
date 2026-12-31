@@ -98,10 +98,12 @@ if (search) {
   const count = document.querySelector('.count');
   const status = document.querySelector('[role="status"]');
   const empty = document.querySelector('.empty');
+  const collections = document.querySelectorAll('.collection');
+  const metricNote = document.querySelector('.metric-note');
   const language = document.querySelector('.langs a');
   const alternate = language.pathname;
   const normalize = value => value.toLowerCase().replace(/ё/g, 'е').replace(/[-_]/g, ' ');
-  const index = cards.map(card => normalize(card.textContent + ' ' + card.dataset.slug));
+  const index = cards.map(card => normalize([card.dataset.slug, ...Array.from(card.querySelectorAll('h3, .version, p, .tags span'), node => node.textContent)].join(' ')));
   const params = new URLSearchParams(location.search);
   let group = filters.find(btn => btn.dataset.filter === params.get('group'))?.dataset.filter || 'all';
   search.value = (params.get('q') || '').slice(0, search.maxLength);
@@ -115,6 +117,10 @@ if (search) {
       if (!card.hidden) matches++;
     });
     filters.forEach(btn => btn.setAttribute('aria-pressed', String(btn.dataset.filter === group)));
+    collections.forEach(section => {
+      section.hidden = !section.querySelector('[data-slug]:not([hidden])');
+    });
+    metricNote.hidden = matches === 0;
     count.textContent = matches;
     status.textContent = (russian ? 'Найдено проектов · ' : 'Matching projects · ') + matches;
     empty.hidden = matches !== 0;
@@ -143,7 +149,13 @@ if (search) {
   filterProjects();
 }
 
+function showPackages() {
+  document.querySelectorAll('#release .package details').forEach(list => list.open = true);
+}
+
+document.querySelector('.versions[href="#release"]')?.addEventListener('click', showPackages);
 function expandTarget() {
+  if (location.hash === '#release') showPackages();
   const target = document.getElementById(location.hash.slice(1));
   if (target instanceof HTMLDetailsElement) target.open = true;
 }

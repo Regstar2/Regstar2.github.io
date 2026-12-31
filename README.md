@@ -15,6 +15,8 @@ For browser regression checks, run `node _checks/portfolio.cjs` with Playwright 
 - Check repository visibility on GitHub immediately before publication. List only public projects. Omit the account profile and this website. Remove references to projects that become private. Never publish material from private issues, pull requests or branches.
 - Update both landing pages and both project pages together. Keep the English route under `/projects/<slug>/` and Russian under `/projects/<slug>/ru/`. Match the slug, release tag, download links, structured data and sitemap. Keep existing deep links.
 - Check the README and published GitHub releases, including prerelease flags and version suffixes. Use published asset names verbatim. Keep stable downloads accessible alongside release candidates. Source-only projects should describe their actual stage.
+- Refresh stars, package downloads and the snapshot date across both locales together. Sum download_count across published GitHub releases including previews. Count APK, EXE, binary ZIP and pwdtt-linux-amd64 assets. Exclude source archives, checksums, manifests and store bundles. These totals count files downloaded, including updates.
+- Link each contribution to its public commit and credit upstream projects. Reuse the project galleries for featured screenshots. Check the recommended package against the expanded list and JSON-LD. Use the universal APK for TgWsProxy Android and prefer stable installers where available.
 - Check keyboard focus, both themes, small and large screens, search and the empty state. Preserve verification files, app-ads.txt and the text and URLs of app privacy policies.
 
 ## Assets and presentation

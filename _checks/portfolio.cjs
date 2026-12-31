@@ -50,6 +50,21 @@ async function test(browser) {
       assert.equal(await page.textContent('.count'), '11');
       assert.equal(await page.locator('[data-slug]').count(), 11);
       assert.equal(await page.locator('#stack li').count(), 11);
+      assert.deepEqual(await page.locator('.flagship').evaluateAll(cards => cards.map(c => c.dataset.slug)),
+        ['tg-ws-proxy-android', 'white-list-checker', 'dns-switcher']);
+      assert.equal(await page.locator('.flagship:has(.preview img)').count(), 3);
+      assert.equal(await page.locator('.more [data-slug]').count(), 8);
+      for (const selector of ['[data-stars]', '[data-downloads]', '.stage', 'time[datetime]']) {
+        assert.equal(await page.locator('article ' + selector).count(), 11);
+      }
+    } else if (url.startsWith('/projects/')) {
+      const file = await page.getAttribute('.recommended', 'href');
+      assert.equal(await page.locator('.recommended').count(), 1);
+      assert.equal(await page.locator('.package a[href="' + file + '"]').count(), 1);
+      assert.equal(JSON.parse(await page.textContent('script[type="application/ld+json"]')).downloadUrl, file);
+      assert.ok(await page.locator('.work a[href*="/commit/"]').count() >= 1);
+      if (url.includes('/tg-ws-proxy-android/')) assert.ok(file.endsWith('-universal.apk'));
+      if (url.includes('/windows-iso-builder/')) assert.ok(!file.includes('-rc.'));
     }
     await page.evaluate(() => document.querySelectorAll('details').forEach(d => d.open = true));
     for (const width of [320, 390, 768, 1024, 1440]) {
@@ -84,7 +99,10 @@ async function test(browser) {
     assert.equal(await visible.count(), 1);
     await page.click('.langs a');
     assert.equal(await visible.count(), 1);
+    assert.equal(await page.isVisible('.featured'), false);
     await page.fill('input','no-such-item');
+    assert.equal(await page.locator('.collection:visible').count(), 0);
+    assert.equal(await page.isVisible('.metric-note'), false);
     await page.click('[data-clear]');
     assert.equal(await visible.count(), 11);
     await page.click('[data-skeleton-open]');
@@ -100,11 +118,15 @@ async function test(browser) {
   }
   if (snaps) {
     for (const [file,url,width,theme] of [['desktop','/',1360,'dark'],['mobile','/ru/',390,'dark'],
-      ['project','/projects/gitdeck/ru/',1240,'dark'],['day','/ru/',1120,'light']]) {
+      ['project','/projects/tg-ws-proxy-android/ru/',1240,'dark'],['day','/ru/',1120,'light']]) {
       await page.setViewportSize({width,height:1000});
       await page.goto(base+url);
       if (await page.getAttribute('html','data-rs-theme') !== theme) await page.click('[data-theme]');
       await page.evaluate(() => document.fonts.ready);
+      if (file === 'desktop') {
+        await page.locator('.featured').screenshot({path:path.join(snaps,'featured.jpg'), quality:85});
+        await page.evaluate(() => window.scrollTo(0,0));
+      }
       await page.screenshot({path:path.join(snaps,file+'.jpg'), quality:85});
     }
   }

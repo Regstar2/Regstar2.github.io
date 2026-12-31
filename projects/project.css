@@ -6,7 +6,14 @@
 main section { padding-block:32px; border-top:var(--line) }
 main h2 { font-size:var(--rs-type-section-heading-size); font-weight:600; margin-bottom:20px }
 .summary { display:grid; grid-template-columns:1.2fr 1fr; gap:48px }
-.summary section:only-child { grid-column:1/-1 }
+.project-meta,.proof { display:flex; flex-wrap:wrap; align-items:center; gap:8px 24px; margin-top:16px }
+.project-meta .version,.project-meta .metrics { margin:0; font-size:14px; line-height:1.55 }
+.intro .actions { margin-top:20px }
+.versions,.proof a { display:inline-flex; align-items:center; flex-wrap:wrap; min-height:44px; gap:8px; color:var(--rs-primary); font-weight:500 }
+.versions:hover,.proof a:hover { text-decoration:underline }
+.proof code { font-size:12px; color:var(--muted) }
+.build-info { margin-top:8px; font-size:13px }
+.summary p+.package { margin-top:16px }
 .summary p { max-width:76ch; font-size:16px }
 main p+p { margin-top:12px }
 .package { border:var(--line); background:var(--rs-surface); padding:16px 20px 4px; border-radius:var(--rs-radius-lg) }
@@ -30,26 +37,19 @@ details[open] summary::after { content:'−' }
 .gallery img { width:100%; aspect-ratio:16/10; object-fit:contain; border-radius:var(--rs-radius-sm) }
 .android img { aspect-ratio:9/18; max-height:340px }
 .gallery span { font-size:12px; text-align:center; padding-bottom:4px }
-.detail-body { padding:4px 0 24px; display:grid; gap:16px }
-.detail-body h2,.detail-body h3 { font-size:16px; margin:0 0 8px; letter-spacing:normal }
-.detail-body p,.detail-body li { max-width:84ch; line-height:1.65 }
-.detail-body li { margin-block:8px; color:var(--muted) }
-.detail-body ul { padding-left:18px }
-.detail-body pre { white-space:pre-wrap; overflow-wrap:anywhere }
-.detail-body :is(.feature-grid,.split,.pipeline,.architecture,.decision-grid,.challenge-grid,.mode-grid,.path-grid,.steps,.project-two-column,.technical,.tech,.terminal-body) { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr)); gap:12px }
-.detail-body :is(article,.arch-layer,.node,.panel,.pipeline-node,.menu-col,.step,.tech-panel,.privacy-panel,.format),aside { border-radius:var(--rs-radius); background:var(--rs-surface); padding:16px }
-.detail-body :is(.decision-tag,.challenge-tag,.route-pill,.path-tag,.mode-code,.mark) { color:var(--rs-primary); display:inline-block; margin:0 8px 8px 0 }
-.detail-body :is(.node,.step,.arch-layer,.pipeline-node,.menu-item)>* { display:block; margin-bottom:6px }
-.tech-row { display:grid; grid-template-columns:1fr 1.3fr; padding:8px 0; gap:12px; border-bottom:var(--line) }
-.tech-row span { color:var(--muted) }
+.detail-body { padding:4px 0 24px; max-width:84ch }
+.detail-body p { font-size:16px }
+.reference+.metric-note { margin:0 0 24px }
 .resources { margin:0 0 40px }
-aside { margin-top:16px }
+
 @media(max-width:760px) {
   .summary { grid-template-columns:1fr; gap:0 }
   .intro { flex-direction:column; gap:16px; padding-bottom:28px }
   .intro .product { width:72px; height:72px }
   .intro h1 { font-size:var(--rs-type-page-heading-size) }
   .back { margin:16px 0 }
+  .recommended { flex-basis:100% }
+  .versions { padding-inline:12px }
   main section { padding-block:24px }
   .gallery,.gallery.android { grid-template-columns:repeat(2,1fr); gap:8px }
   .gallery:not(.android) { grid-template-columns:1fr }

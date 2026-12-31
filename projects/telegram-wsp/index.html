@@ -59,7 +59,7 @@
       <section><h2>v13.4.6-wsp.6</h2><p>Based on Telegram 13.4.6 (7421). Before installing, check for another build with the same package name, org.telegram.messenger.web. Android blocks updates signed with a different key.</p><p>CF Proxy defaults to WS on port 80 without TLS unless you saved another setting. For WSS on port 443, clear the no-TLS option in CF Proxy settings.</p></section>
       <section id="release"><h2>Downloads</h2><div class="package"><a href="https://github.com/Regstar2/telegram-wsp/releases/tag/v13.4.6-wsp.6">Release v13.4.6-wsp.6 <svg class="i open" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><time datetime="2026-12-20">2026-12-20</time><details><summary>Files (2)</summary><a href="https://github.com/Regstar2/telegram-wsp/releases/download/v13.4.6-wsp.6/SHA256SUMS.txt">SHA256SUMS.txt</a><a href="https://github.com/Regstar2/telegram-wsp/releases/download/v13.4.6-wsp.6/Telegram-WSP-release.apk">Telegram-WSP-release.apk</a></details></div></section>
     </div>
-    
+
     <section class="reference"><h2>Project details</h2>
       <details id="overview"><summary>Minimal changes to original Telegram</summary><div class="detail-body"><div class="project-section-heading">
         <div></div>
@@ -89,9 +89,9 @@
       </div>
       <div class="pipeline">
         <div class="pipeline-node"><span>01 / client</span><strong>Telegram-WSP</strong><small>Telegram Android + small overlay</small></div>
-        
+
         <div class="pipeline-node pipeline-primary"><span>02 / localhost</span><strong>127.0.0.1:1443</strong><small>Telegram proxy API boundary</small></div>
-        
+
         <div class="pipeline-node pipeline-result"><span>03 / transport</span><strong>tgwsproxy-core</strong><small>cf_proxy_ws · direct_ws · cf_worker_ws · tcp_fallback</small></div>
       </div>
     </div></details>
@@ -110,9 +110,9 @@
       </div>
       <div class="pipeline">
         <div class="pipeline-node"><span>origin</span><strong>Flowseal/tg-ws-proxy</strong><small>original WebSocket runtime</small></div>
-        
+
         <div class="pipeline-node pipeline-primary"><span>android lineage</span><strong>amurcanov → Regstar2</strong><small>tg-ws-proxy-android forks</small></div>
-        
+
         <div class="pipeline-node pipeline-result"><span>embedded core</span><strong>Regstar2/tgwsproxy-core</strong><small>reusable Android/native runtime</small></div>
       </div>
     </div></details>
@@ -123,7 +123,7 @@
     <span>© 2026 Regstar</span>
     <a href="mailto:regstar02@gmail.com">regstar02@gmail.com</a>
     <a href="https://github.com/Regstar2">GitHub <svg class="i open" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-    
+
   </footer>
 </body>
 </html>

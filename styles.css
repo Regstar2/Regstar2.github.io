@@ -20,7 +20,10 @@ a:hover, .icon-btn:hover, .rs-root .rs-tab:hover { color:var(--rs-primary) }
 .rs-button--tertiary:hover { color:var(--rs-primary) }
 h1,h2,h3,p,ul { margin:0 }
 h1,h2,h3 { text-wrap:balance }
-h1 { font-size:var(--rs-type-display-size); line-height:1.2; line-height:1.28; line-height:1.5; font-weight:600; line-height:1.6 }
+h1 { font-size:var(--rs-type-display-size); line-height:1.2; font-weight:700 }
+h2 { font-size:var(--rs-type-page-heading-size); line-height:var(--rs-type-page-heading-line); font-weight:700 }
+h3 { font-size:var(--rs-type-card-title-size); line-height:var(--rs-type-card-title-line); font-weight:600 }
+p { color:var(--muted); line-height:1.6 }
 img { max-width:100%; display:block }
 .i { width:20px; height:20px; flex:none; vertical-align:middle }
 .open { width:16px; height:16px }

@@ -149,7 +149,13 @@ if (search) {
   filterProjects();
 }
 
+function showPackages() {
+  document.querySelectorAll('#release .package details').forEach(list => list.open = true);
+}
+
+document.querySelector('.versions[href="#release"]')?.addEventListener('click', showPackages);
 function expandTarget() {
+  if (location.hash === '#release') showPackages();
   const target = document.getElementById(location.hash.slice(1));
   if (target instanceof HTMLDetailsElement) target.open = true;
 }

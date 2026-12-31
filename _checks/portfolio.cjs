@@ -111,8 +111,12 @@ async function test(browser) {
     assert.ok(!await page.isVisible('dialog'));
     await page.click('[data-slug=gitdeck] h3 a');
     await page.click('a[href="#release"]');
+    const archive = '.package [href$=".zip"]';
+    assert.ok(await page.isVisible(archive));
     await page.click('.package summary');
-    assert.ok(await page.isVisible('.package [href$=".zip"]'));
+    assert.ok(!await page.isVisible(archive));
+    await page.click('a[href="#release"]');
+    assert.ok(await page.isVisible(archive));
     await page.click('.langs a');
     assert.ok(page.url().endsWith('/projects/gitdeck'+url));
   }

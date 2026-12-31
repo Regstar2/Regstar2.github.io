@@ -1,122 +1,95 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" data-rs-theme="dark">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#090a0e">
-  <meta name="description" content="Text Quest Anthology — антология интерактивных историй для Android. Первая история «Завалинка»: ветвящийся хоррор, выборы, разные концовки и офлайн-прохождение.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Text Quest Anthology — Regstar</title>
+  <meta name="description" content="Интерактивный хоррор «Завалинка». Решения по ходу сюжета меняют финал истории.">
+  <meta name="theme-color" content="#0D0D0D">
   <link rel="canonical" href="https://regstar2.github.io/projects/text-quest-anthology/ru/">
   <link rel="alternate" hreflang="en" href="https://regstar2.github.io/projects/text-quest-anthology/">
   <link rel="alternate" hreflang="ru" href="https://regstar2.github.io/projects/text-quest-anthology/ru/">
   <link rel="alternate" hreflang="x-default" href="https://regstar2.github.io/projects/text-quest-anthology/">
-  <meta property="og:title" content="Text Quest Anthology — текстовый хоррор-квест для Android">
-  <meta property="og:description" content="Text Quest Anthology — антология интерактивных историй для Android. Первая история «Завалинка»: ветвящийся хоррор, выборы, разные концовки и офлайн-прохождение.">
+  <meta property="og:title" content="Text Quest Anthology — Regstar">
+  <meta property="og:description" content="Интерактивный хоррор «Завалинка». Решения по ходу сюжета меняют финал истории.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://regstar2.github.io/projects/text-quest-anthology/ru/">
   <meta property="og:locale" content="ru_RU">
-  <meta property="og:locale:alternate" content="en_US">
-  <meta property="og:image" content="https://raw.githubusercontent.com/Regstar2/text-quest-anthology/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png">
-  <meta name="twitter:card" content="summary">
-  <title>Text Quest Anthology — текстовый хоррор-квест для Android</title>
-  <link rel="icon" href="../../../favicon.ico" sizes="any">
-  <link rel="stylesheet" href="../../../styles.css">
-  <link rel="stylesheet" href="../../../projects/project.css">
-  <style>
-    .project-status{border-color:rgba(239,193,93,.25);background:rgba(210,153,34,.12);color:#efc15d}
-    .quest-title{font-size:clamp(3rem,5.5vw,5.5rem)!important;line-height:1.02!important;overflow-wrap:anywhere;letter-spacing:-.055em!important}
-    .quest-visual{min-height:500px;padding:clamp(24px,4vw,45px);display:flex;flex-direction:column;justify-content:space-between;gap:40px;border:1px solid var(--border);border-radius:30px;background:radial-gradient(ellipse at 60% 0%,rgba(99,67,157,.27),transparent 54%),linear-gradient(156deg,#1b1930,#10111d 58%,#0d0e18);box-shadow:0 30px 80px rgba(0,0,0,.23)}
-    .quest-visual-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
-    .quest-visual-top img{width:66px;height:66px;border-radius:16px;object-fit:contain;background:#0e101b}
-    .quest-visual-kicker{color:var(--code);font:600 .75rem/1.6 "JetBrains Mono",monospace;letter-spacing:.1em}
-    .quest-story-name{font-size:clamp(3.5rem,7vw,6rem);line-height:1;letter-spacing:-.06em;margin:14px 0}
-    .quest-story-line{max-width:440px;color:var(--muted-strong);font-size:1.18rem;line-height:1.55}
-    .quest-steps{display:flex;flex-wrap:wrap;gap:8px;padding-top:23px;border-top:1px solid rgba(255,255,255,.12)}
-    .quest-steps span{border:1px solid var(--border);border-radius:10px;padding:9px 11px;color:var(--muted);font:600 .69rem "JetBrains Mono",monospace;letter-spacing:.035em}
-    .quest-credits{color:var(--muted);line-height:1.8;margin-top:24px}
-    .quest-privacy-link{display:inline-block;margin-top:20px;color:var(--code)}
-    .quest-privacy-link:hover{text-decoration:underline}
-    .quest-cta-note{color:var(--muted);max-width:690px;margin:16px auto 0}
-    @media(max-width:1050px){.quest-visual{min-height:420px}.quest-title{font-size:clamp(3.2rem,8vw,5rem)!important}}
-    @media(max-width:760px){.quest-visual{min-height:380px}.quest-title{font-size:clamp(2.7rem,11vw,4.2rem)!important}.quest-story-name{font-size:clamp(3.2rem,13vw,5.2rem)}}
-  </style>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Text Quest Anthology","applicationCategory":"GameApplication","operatingSystem":"Android 7.0 or later","softwareVersion":"0.4.0-rc.2","datePublished":"2026-10-10","downloadUrl":"https://github.com/Regstar2/text-quest-anthology/releases/download/v0.4.0-rc.2/text-quest-anthology-v0.4.0-rc.2.apk","url":"https://regstar2.github.io/projects/text-quest-anthology/ru/","inLanguage":"ru","description":"Text Quest Anthology — антология интерактивных историй для Android. Первая история «Завалинка»: ветвящийся хоррор, выборы, разные концовки и офлайн-прохождение.","author":{"@type":"Person","name":"Regstar","url":"https://github.com/Regstar2"},"sameAs":["https://github.com/Regstar2/text-quest-anthology"],"offers":{"@type":"Offer","price":0,"priceCurrency":"RUB"}}</script>
+  <meta property="og:url" content="https://regstar2.github.io/projects/text-quest-anthology/ru/">
+  <meta property="og:image" content="https://regstar2.github.io/assets/social-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@type": "SoftwareApplication", "name": "Text Quest Anthology", "sameAs": "https://github.com/Regstar2/text-quest-anthology", "softwareVersion": "v0.4.0-rc.2", "operatingSystem": "Android", "downloadUrl": "https://github.com/Regstar2/text-quest-anthology/releases/tag/v0.4.0-rc.2", "@context": "https://schema.org", "url": "https://regstar2.github.io/projects/text-quest-anthology/ru/", "inLanguage": "ru", "dateModified": "2026-12-31", "description": "Интерактивный хоррор «Завалинка». Решения по ходу сюжета меняют финал истории."}</script>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <script src="/theme.js"></script>
+  <link rel="stylesheet" href="/assets/ui/regstar-tokens.css">
+  <link rel="stylesheet" href="/assets/ui/regstar-components.css">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/script.js" defer></script>
+  <link rel="stylesheet" href="/projects/project.css">
 </head>
-<body class="project-page">
-  <header class="project-header project-shell">
-    <a class="brand" href="../../../ru/">REGSTAR</a>
-    <nav class="project-nav" aria-label="Навигация по проекту">
-      <a href="#overview">История</a>
-      <a href="#features">Возможности</a>
-      <a href="#technology">Технологии</a>
-      <div class="lang-switch" aria-label="Язык"><a href="../" lang="en" hreflang="en">EN</a><span class="active" aria-current="page">RU</span></div>
-      <a class="project-nav-github" href="https://github.com/Regstar2/text-quest-anthology" target="_blank" rel="noreferrer">GitHub ↗</a>
-    </nav>
+<body class="rs-root">
+  <a class="skip" href="#top">К содержимому</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="/ru/"><img class="dark-only" src="/assets/brand/regstar-main-white.svg" alt=""><img class="light-only" src="/assets/brand/regstar-main-black.svg" alt="">Regstar</a>
+      <button class="menu-toggle icon-btn" data-menu-toggle aria-expanded="false" aria-label="Открыть навигацию" aria-controls="primary-nav"><svg class="i menu" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      <nav id="primary-nav" aria-label="Навигация" data-menu>
+        <a href="/ru/#projects">Проекты</a>
+        <a href="/ru/#stack">Технологии</a>
+        <a href="/ru/#contact">Контакты</a>
+      </nav>
+      <div class="tools">
+        <div class="langs"><a href="/projects/text-quest-anthology/" hreflang="en" lang="en" aria-label="English">EN</a><span aria-current="page">RU</span></div>
+        <button class="icon-btn theme" aria-label="Сменить тему" data-theme><svg class="i sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0"/></svg><svg class="i moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg></button>
+        <a class="icon-btn" href="https://github.com/Regstar2" aria-label="GitHub • Regstar2"><svg class="i git" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.2-3.11-.12-.29-.52-1.47.11-3.07 0 0 .99-.32 3.19 1.19a11 11 0 0 1 5.81 0c2.21-1.51 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.71 5.44-5.29 5.73.42.36.79 1.06.79 2.15v3.18c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg></a>
+      </div>
+    </div>
   </header>
-  <main>
-    <section class="project-hero project-shell">
-      <div class="project-hero-copy">
-        <a class="project-breadcrumb" href="../../../ru/#projects">← Все проекты</a>
-        <div class="project-identity">
-          <img class="project-logo" src="https://raw.githubusercontent.com/Regstar2/text-quest-anthology/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="Иконка Text Quest Anthology">
-          <span class="project-status">MVP · v0.4.0-rc.2</span>
-        </div>
-        <p class="code-label">&gt; android / текстовые квесты / хоррор</p>
-        <h1 class="quest-title">Text Quest Anthology</h1>
-        <p class="project-lead">Ночлег в опустевшем посёлке оборачивается борьбой за выживание.</p>
-        <p class="project-summary">Text Quest Anthology — Android-приложение с интерактивными текстовыми историями. Первая история, «Завалинка», — законченный хоррор, где принятые решения влияют на развитие событий и финал.</p>
-        <div class="hero-tags project-tags"><span>Android</span><span>React Native</span><span>TypeScript</span><span>Ink</span></div>
-        <div class="project-actions">
-          <a class="button button-primary project-download" href="https://github.com/Regstar2/text-quest-anthology/releases/download/v0.4.0-rc.2/text-quest-anthology-v0.4.0-rc.2.apk">Скачать APK</a>
-          <a class="button button-secondary" href="https://github.com/Regstar2/text-quest-anthology/releases/tag/v0.4.0-rc.2" target="_blank" rel="noreferrer">Описание релиза ↗</a>
-          <a class="button button-secondary" href="https://github.com/Regstar2/text-quest-anthology" target="_blank" rel="noreferrer">Исходный код ↗</a>
-        </div>
+  <main class="wrap" id="top" tabindex="-1">
+    <a class="back" href="/ru/#projects"><svg class="i back" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg>Все проекты</a>
+    <div class="intro">
+      <img class="product" src="/assets/icons/text-quest-anthology.webp" alt="">
+      <div>
+        <div class="tags"><span>Android</span><span>React Native</span><span>Ink</span></div>
+        <h1>Text Quest Anthology</h1>
+        <p class="lead">Интерактивный хоррор «Завалинка». Решения по ходу сюжета меняют финал истории.</p>
+        <div class="actions"><a class="rs-button rs-button--primary" href="#release">Загрузки<svg class="i down" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a><a class="rs-button rs-button--secondary" href="https://github.com/Regstar2/text-quest-anthology"><svg class="i git" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.2-3.11-.12-.29-.52-1.47.11-3.07 0 0 .99-.32 3.19 1.19a11 11 0 0 1 5.81 0c2.21-1.51 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.71 5.44-5.29 5.73.42.36.79 1.06.79 2.15v3.18c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub<svg class="i open" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
       </div>
-      <div class="quest-visual" aria-label="Иллюстративная карточка истории «Завалинка»">
-        <div class="quest-visual-top"><span class="quest-visual-kicker">ПЕРВАЯ ИСТОРИЯ</span><img src="https://raw.githubusercontent.com/Regstar2/text-quest-anthology/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="" aria-hidden="true"></div>
-        <div><p class="code-label">&gt; story / 01</p><div class="quest-story-name">Завалинка</div><p class="quest-story-line">Ночлег в опустевшем посёлке оборачивается борьбой за выживание.</p></div>
-        <div class="quest-steps"><span>ЧИТАЙ</span><span>ВЫБИРАЙ</span><span>ВЫЖИВАЙ</span></div>
-      </div>
-    </section>
-    <section class="project-facts">
-      <div class="facts-grid project-shell">
-        <div><span>Стадия</span><strong>MVP</strong></div>
-        <div><span>Платформа</span><strong>Android 7.0+</strong></div>
-        <div><span>История</span><strong>Завалинка</strong></div>
-        <div><span>Релиз</span><strong>v0.4.0-rc.2</strong></div>
-      </div>
-    </section>
-    <section id="overview" class="project-section project-shell">
-      <div class="project-section-heading">
-        <div><p class="code-label">&gt; Сюжет</p><h2>Завалинка</h2></div>
+    </div>
+    <div class="summary">
+      <section><h2>v0.4.0-rc.2</h2><p>В первой публичной версии доступна одна законченная история. Прогресс и открытые концовки сохраняются на устройстве. На GitHub опубликован кандидат в релизы.</p></section>
+      <section id="release"><h2>Загрузки</h2><div class="package"><a href="https://github.com/Regstar2/text-quest-anthology/releases/tag/v0.4.0-rc.2">Кандидат в релизы v0.4.0-rc.2 <svg class="i open" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><time datetime="2026-10-10">2026-10-10</time><details><summary>Файлы (2)</summary><a href="https://github.com/Regstar2/text-quest-anthology/releases/download/v0.4.0-rc.2/text-quest-anthology-v0.4.0-rc.2.apk">text-quest-anthology-v0.4.0-rc.2.apk</a><a href="https://github.com/Regstar2/text-quest-anthology/releases/download/v0.4.0-rc.2/text-quest-anthology-v0.4.0-rc.2.aab">text-quest-anthology-v0.4.0-rc.2.aab</a></details></div></section>
+    </div>
+    
+    <section class="reference"><h2>Подробнее о проекте</h2>
+      <details id="overview"><summary>Завалинка</summary><div class="detail-body"><div class="project-section-heading">
+        <div></div>
         <p>Хоррор-история, рассказанная через текст и решения игрока. Выборы влияют на доступные сцены, положение персонажей и итог прохождения.</p>
       </div>
       <div class="project-two-column">
-        <article class="tech-panel"><p class="code-label">01 / история</p><h2>Разветвлённый сюжет</h2><p class="quest-credits">История написана на Ink. Решения открывают разные пути, а прохождение одной сюжетной линии не раскрывает все возможные исходы.</p></article>
-        <article class="privacy-panel"><p class="code-label">02 / прогресс</p><h2>Продолжение с места остановки</h2><p class="quest-credits">Прогресс и открытые концовки сохраняются на устройстве. После завершения можно начать историю заново, не потеряв уже найденные финалы.</p></article>
+        <article class="tech-panel"><h2>Разветвлённый сюжет</h2><p class="quest-credits">История написана на Ink. Решения открывают разные пути, а прохождение одной сюжетной линии не раскрывает все возможные исходы.</p></article>
+        <article class="privacy-panel"><h2>Продолжение с места остановки</h2><p class="quest-credits">Прогресс и открытые концовки сохраняются на устройстве. После завершения можно начать историю заново, не потеряв уже найденные финалы.</p></article>
       </div>
-    </section>
-    <section id="features" class="project-section project-shell">
-      <div class="project-section-heading">
-        <div><p class="code-label">&gt; игровой процесс</p><h2>Возможности</h2></div>
+    </div></details>
+      <details id="features"><summary>Возможности</summary><div class="detail-body"><div class="project-section-heading">
+        <div></div>
         <p>В MVP входит одна законченная история и основные функции для комфортного прохождения.</p>
       </div>
       <div class="feature-grid">
-        <article class="feature-card"><span class="feature-index">01</span><span class="feature-icon">ТЕКСТ</span><h3>Постраничное чтение</h3><p>Текст разбит на страницы. Размер шрифта можно менять с перерасчётом страниц.</p></article>
-        <article class="feature-card"><span class="feature-index">02</span><span class="feature-icon">ВЫБОР</span><h3>Решения и последствия</h3><p>На развилках вы выбираете действия и можете прийти к разным концовкам.</p></article>
-        <article class="feature-card"><span class="feature-index">03</span><span class="feature-icon">СЕЙВ</span><h3>Локальные сохранения</h3><p>Прогресс сохраняется на устройстве. После закрытия приложения можно продолжить чтение.</p></article>
-        <article class="feature-card"><span class="feature-index">04</span><span class="feature-icon">ОФЛАЙН</span><h3>Игра без интернета</h3><p>Чтение, выборы, продолжение прохождения и просмотр концовок работают без обязательной сети.</p></article>
-        <article class="feature-card"><span class="feature-index">05</span><span class="feature-icon">КАТАЛОГ</span><h3>Библиотека историй</h3><p>Истории выбираются из встроенного каталога. Сейчас доступна «Завалинка».</p></article>
-        <article class="feature-card"><span class="feature-index">06</span><span class="feature-icon">ЗАНОВО</span><h3>Повторное прохождение</h3><p>Начните новую попытку, сохранив сведения об уже открытых концовках.</p></article>
+        <article class="feature-card"><h3>Постраничное чтение</h3><p>Текст разбит на страницы. Размер шрифта можно менять с перерасчётом страниц.</p></article>
+        <article class="feature-card"><h3>Решения и последствия</h3><p>На развилках вы выбираете действия и можете прийти к разным концовкам.</p></article>
+        <article class="feature-card"><h3>Локальные сохранения</h3><p>Прогресс сохраняется на устройстве. После закрытия приложения можно продолжить чтение.</p></article>
+        <article class="feature-card"><h3>Игра без интернета</h3><p>Чтение, выборы, продолжение прохождения и просмотр концовок работают без обязательной сети.</p></article>
+        <article class="feature-card"><h3>Библиотека историй</h3><p>Истории выбираются из встроенного каталога. Сейчас доступна «Завалинка».</p></article>
+        <article class="feature-card"><h3>Повторное прохождение</h3><p>Начните новую попытку, сохранив сведения об уже открытых концовках.</p></article>
       </div>
-    </section>
-    <section id="technology" class="project-section project-shell">
-      <div class="project-section-heading">
-        <div><p class="code-label">&gt; stack / scope</p><h2>Технологии</h2></div>
+    </div></details>
+      <details id="technology"><summary>Технологии</summary><div class="detail-body"><div class="project-section-heading">
+        <div></div>
         <p>Приложение написано на React Native и TypeScript. За ветвление сюжета отвечает Ink/inkjs, истории поставляются вместе с приложением.</p>
       </div>
       <div class="project-two-column">
         <article class="tech-panel">
-          <p class="code-label">Стек</p>
+          
           <div class="tech-list">
           <div><strong>Android 7.0+</strong><span>Платформа</span></div>
           <div><strong>React Native · TypeScript</strong><span>Приложение</span></div>
@@ -125,30 +98,23 @@
           </div>
         </article>
         <article class="privacy-panel">
-          <p class="code-label">Границы MVP</p><h2>Публичный MVP, а не готовая антология</h2><p class="quest-credits">Сейчас доступна одна история на русском языке. Аккаунтов, облачной синхронизации, веб-версии и сборки для iOS нет. Основной игровой сценарий работает офлайн; рекламный SDK при наличии сети может обращаться к интернету.</p>
+          <h2>Публичный MVP, а не готовая антология</h2><p class="quest-credits">Сейчас доступна одна история на русском языке. Аккаунтов, облачной синхронизации, веб-версии и сборки для iOS нет. Основной игровой сценарий работает офлайн; рекламный SDK при наличии сети может обращаться к интернету.</p>
         </article>
       </div>
-    </section>
-    <section class="project-section project-shell">
-      <div class="project-section-heading">
-        <div><p class="code-label">&gt; данные</p><h2>Приватность и установка</h2></div>
-        <p>Прогресс, настройки и найденные концовки хранятся локально. В Android-сборку входит Yandex Mobile Ads, который может обрабатывать технические данные при показе рекламы. <a class="quest-privacy-link" href="../../../privacy/text-quest-anthology/" target="_blank" rel="noreferrer">Политика конфиденциальности ↗</a></p>
+    </div></details>
+      <details><summary>Приватность и установка</summary><div class="detail-body"><div class="project-section-heading">
+        <div></div>
+        <p>Прогресс, настройки и найденные концовки хранятся локально. В Android-сборку входит Yandex Mobile Ads, который может обрабатывать технические данные при показе рекламы. <a class="quest-privacy-link" href="/privacy/text-quest-anthology/" target="_blank" rel="noreferrer">Политика конфиденциальности ↗</a></p>
       </div>
+    </div></details>
     </section>
-    <section class="project-cta project-shell">
-      <img src="https://raw.githubusercontent.com/Regstar2/text-quest-anthology/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="Иконка приложения">
-      <p class="code-label">$ current_release</p>
-      <h2>Пройти «Завалинку»</h2>
-      <p class="quest-cta-note">APK для Android · release candidate v0.4.0-rc.2. Публикация в RuStore на этой странице не заявлена.</p>
-      <div class="project-actions project-actions-center">
-        <a class="button button-primary project-download" href="https://github.com/Regstar2/text-quest-anthology/releases/download/v0.4.0-rc.2/text-quest-anthology-v0.4.0-rc.2.apk">Скачать APK</a>
-        <a class="button button-secondary" href="https://github.com/Regstar2/text-quest-anthology/releases/tag/v0.4.0-rc.2" target="_blank" rel="noreferrer">Описание релиза ↗</a>
-      </div>
-    </section>
+    <div class="actions resources"><a class="rs-button rs-button--secondary" href="https://github.com/Regstar2/text-quest-anthology#readme">Документация<svg class="i open" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="rs-button rs-button--secondary" href="https://github.com/Regstar2/text-quest-anthology/issues">Обсуждение задач<svg class="i open" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="rs-button rs-button--tertiary" href="/ru/#projects">Все проекты<svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
   </main>
-  <footer class="project-footer project-shell">
-    <span>Страница проекта · Text Quest Anthology</span>
-    <div class="project-footer-contacts"><a href="https://github.com/Regstar2/text-quest-anthology" target="_blank" rel="noreferrer">GitHub ↗</a><span>Обновлено · 10 октября 2026</span></div>
+  <footer class="wrap">
+    <span>© 2026 Regstar</span>
+    <a href="mailto:regstar02@gmail.com">regstar02@gmail.com</a>
+    <a href="https://github.com/Regstar2">GitHub <svg class="i open" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    
   </footer>
 </body>
 </html>

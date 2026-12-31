@@ -1,288 +1,160 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-rs-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#5C3A9E">
-  <meta name="description" content="Regstar — Software Engineering student and AI-assisted developer. Desktop, Android, networking and utility projects.">
+  <title>Regstar — Software projects</title>
+  <meta name="description" content="I study software engineering and build Android apps, Windows utilities and tools for developers.">
+  <meta name="theme-color" content="#0D0D0D">
   <link rel="canonical" href="https://regstar2.github.io/">
   <link rel="alternate" hreflang="en" href="https://regstar2.github.io/">
   <link rel="alternate" hreflang="ru" href="https://regstar2.github.io/ru/">
   <link rel="alternate" hreflang="x-default" href="https://regstar2.github.io/">
-  <meta property="og:title" content="Regstar">
-  <meta property="og:description" content="Software Engineering student · AI-assisted developer">
+  <meta property="og:title" content="Regstar — Software projects">
+  <meta property="og:description" content="I study software engineering and build Android apps, Windows utilities and tools for developers.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
-  <meta property="og:locale:alternate" content="ru_RU">
   <meta property="og:url" content="https://regstar2.github.io/">
   <meta property="og:image" content="https://regstar2.github.io/assets/social-preview.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Regstar — Software Engineering student · AI-assisted developer">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Regstar">
-  <meta name="twitter:description" content="Software Engineering student · AI-assisted developer">
-  <meta name="twitter:image" content="https://regstar2.github.io/assets/social-preview.png">
-  <title>Regstar</title>
-
-  <link rel="icon" href="./favicon.ico" sizes="any">
-  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","url":"https://regstar2.github.io/","inLanguage":"en","dateModified":"2026-11-01","mainEntity":{"@type":"Person","name":"Regstar","alternateName":"Regstar2","identifier":"Regstar2","url":"https://regstar2.github.io/","description":"Software Engineering student and developer of Windows, Android, networking and utility projects.","image":"https://regstar2.github.io/assets/profile/photo.jpg","sameAs":["https://github.com/Regstar2"]}}</script>
-
-  <script src="./script.js" defer></script>
+  <script type="application/ld+json">{"@type": "ProfilePage", "mainEntity": {"@type": "Person", "name": "Regstar", "alternateName": "Regstar2", "sameAs": ["https://github.com/Regstar2"], "image": "https://regstar2.github.io/assets/profile/photo.jpg"}, "@context": "https://schema.org", "url": "https://regstar2.github.io/", "inLanguage": "en", "dateModified": "2026-12-31", "description": "I study software engineering and build Android apps, Windows utilities and tools for developers."}</script>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <script src="/theme.js"></script>
+  <link rel="stylesheet" href="/assets/ui/regstar-tokens.css">
+  <link rel="stylesheet" href="/assets/ui/regstar-components.css">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/script.js" defer></script>
+  
 </head>
-<body>
-  <a class="skip-link" href="#top">Skip to content</a>
-  <div class="page-glow page-glow-left" aria-hidden="true"></div>
-  <div class="page-glow page-glow-right" aria-hidden="true"></div>
-
+<body class="rs-root">
+  <a class="skip" href="#top">Skip to content</a>
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="Regstar home">REGSTAR</a>
-    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav" data-menu-toggle>
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-    <nav id="primary-nav" class="site-nav" aria-label="Primary navigation" data-menu>
-      <a href="#projects">Projects</a>
-      <a href="#stack">Stack</a>
-      <a href="#contact">Contact</a>
-      <div class="lang-switch" aria-label="Language">
-        <span class="active" aria-current="page">EN</span>
-        <a href="./ru/" lang="ru" hreflang="ru">RU</a>
+    <div class="wrap bar">
+      <a class="brand" href="/"><img class="dark-only" src="/assets/brand/regstar-main-white.svg" alt=""><img class="light-only" src="/assets/brand/regstar-main-black.svg" alt="">Regstar</a>
+      <button class="menu-toggle icon-btn" data-menu-toggle aria-expanded="false" aria-label="Open navigation" aria-controls="primary-nav"><svg class="i menu" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      <nav id="primary-nav" aria-label="Navigation" data-menu>
+        <a href="/#projects">Projects</a>
+        <a href="/#stack">Tech stack</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+      <div class="tools">
+        <div class="langs"><span aria-current="page">EN</span><a href="/ru/" hreflang="ru" lang="ru" aria-label="Русский">RU</a></div>
+        <button class="icon-btn theme" aria-label="Switch theme" data-theme><svg class="i sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0"/></svg><svg class="i moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg></button>
+        <a class="icon-btn" href="https://github.com/Regstar2" aria-label="GitHub • Regstar2"><svg class="i git" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.2-3.11-.12-.29-.52-1.47.11-3.07 0 0 .99-.32 3.19 1.19a11 11 0 0 1 5.81 0c2.21-1.51 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.71 5.44-5.29 5.73.42.36.79 1.06.79 2.15v3.18c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg></a>
       </div>
-      <a class="nav-github" href="https://github.com/Regstar2" target="_blank" rel="noreferrer">GitHub ↗</a>
-    </nav>
+    </div>
   </header>
-
-  <main id="top" tabindex="-1">
-    <section class="hero section-shell" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="code-label">&gt; profile</p>
-        <h1 id="hero-title">Regstar</h1>
-        <p class="hero-role">Software Engineering student · AI-assisted developer</p>
-        <p class="hero-focus">Desktop · Android · Networking · Utilities</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Projects</a>
-          <a class="button button-secondary" href="https://github.com/Regstar2" target="_blank" rel="noreferrer">GitHub ↗</a>
+  <main class="wrap" id="top" tabindex="-1">
+    <section class="hero">
+      <div>
+        <p class="eyeline">Software developer</p>
+        <h1>Regstar<span>.</span></h1>
+        <p class="lead">I study software engineering and build Android apps, Windows utilities and tools for developers.</p>
+        <div class="actions">
+          <a class="rs-button rs-button--primary" href="#projects">View projects<svg class="i down" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+          <a class="rs-button rs-button--secondary" href="https://github.com/Regstar2"><svg class="i git" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.2-3.11-.12-.29-.52-1.47.11-3.07 0 0 .99-.32 3.19 1.19a11 11 0 0 1 5.81 0c2.21-1.51 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.71 5.44-5.29 5.73.42.36.79 1.06.79 2.15v3.18c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub<svg class="i open" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
         </div>
       </div>
-
-      <div class="hero-visual" aria-hidden="true">
-        <div class="cat-frame cat-frame-main">
-          <img src="./assets/profile/cat.jpg" alt="" fetchpriority="high">
-        </div>
-        <div class="cat-frame cat-frame-small">
-          <img src="./assets/profile/photo.jpg" alt="" loading="lazy">
-        </div>
-      </div>
+      <img class="art" src="/assets/brand/code-cat.webp" width="1152" height="768" alt="" fetchpriority="high">
     </section>
-
-    <section id="stack" class="stack-section section-shell" aria-labelledby="stack-title">
-      <div class="section-heading compact-heading">
-        <p class="code-label">$ stack</p>
-        <h2 id="stack-title">Technologies</h2>
+    <section id="projects" aria-labelledby="catalog">
+      <div class="catalog-head">
+        <h2 id="catalog">Projects <span class="count">15</span></h2>
+        <label class="search"><svg class="i search" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0ZM15 15l6 6"/></svg><input class="rs-input" type="search" aria-label="Search by project or technology" placeholder="Search projects…" maxlength="100"></label>
       </div>
-
-      <div class="stack-list" aria-label="Technology stack">
-        <img src="./assets/stack/python.svg" alt="Python" title="Python">
-        <img src="./assets/stack/java.svg" alt="Java" title="Java">
-        <img src="./assets/stack/csharp.svg" alt="C#" title="C#">
-        <img src="./assets/stack/go.svg" alt="Go" title="Go">
-        <img src="./assets/stack/kotlin.svg" alt="Kotlin" title="Kotlin">
-        <img src="./assets/stack/dotnet.svg" alt=".NET" title=".NET">
-        <img src="./assets/stack/android.svg" alt="Android" title="Android">
-        <img src="./assets/stack/docker.svg" alt="Docker" title="Docker">
-        <img src="./assets/stack/vscode.svg" alt="VS Code" title="VS Code">
-        <img src="./assets/stack/git.svg" alt="Git" title="Git">
-        <img src="./assets/stack/powershell.svg" alt="PowerShell" title="PowerShell">
+      <div class="filters" role="group" aria-label="Filter projects"><button class="rs-tab" data-filter="all" aria-pressed="true">All</button><button class="rs-tab" data-filter="android" aria-pressed="false">Android</button><button class="rs-tab" data-filter="windows" aria-pressed="false">Windows</button><button class="rs-tab" data-filter="web" aria-pressed="false">Web</button><button class="rs-tab" data-filter="network" aria-pressed="false">Networking</button><button class="rs-tab" data-filter="tools" aria-pressed="false">Tools</button><button class="rs-tab" data-filter="creative" aria-pressed="false">Creative</button></div>
+      <p class="sr" role="status"></p>
+      <div class="cards">
+        <article class="rs-card" data-groups="android network" data-slug="tg-ws-proxy-android">
+          <div class="card-title"><img class="product" src="/assets/icons/tg-ws-proxy-android.webp" alt=""><div><h3><a href="/projects/tg-ws-proxy-android/">TgWsProxy Android</a></h3><span class="version">v1.11.12</span></div><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+          <p>Run a local Telegram proxy with MTProto or SOCKS5 and switch routes from your phone.</p>
+          <div class="bottom"><div class="tags"><span>Android</span><span>Kotlin</span><span>Go</span></div><a class="repo" href="https://github.com/Regstar2/tg-ws-proxy-android" aria-label="TgWsProxy Android — GitHub"><svg class="i git" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.2-3.11-.12-.29-.52-1.47.11-3.07 0 0 .99-.32 3.19 1.19a11 11 0 0 1 5.81 0c2.21-1.51 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.71 5.44-5.29 5.73.42.36.79 1.06.79 2.15v3.18c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg></a></div>
+        </article>
+        <article class="rs-card" data-groups="web tools" data-slug="gitdeck">
+          <div class="card-title"><img class="product" src="/assets/icons/gitdeck.webp" alt=""><div><h3><a href="/projects/gitdeck/">Gitdeck</a></h3><span class="version">v1.2.1</span></div><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+          <p>Track issues, pull requests and milestones across GitHub, GitLab and Forgejo in one local dashboard.</p>
+          <div class="bottom"><div class="tags"><span>Web</span><span>TypeScript</span><span>Node.js</span></div><a class="repo" href="https://github.com/Regstar2/gitdeck" aria-label="Gitdeck — GitHub"><svg class="i git" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.2-3.11-.12-.29-.52-1.47.11-3.07 0 0 .99-.32 3.19 1.19a11 11 0 0 1 5.81 0c2.21-1.51 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.71 5.44-5.29 5.73.42.36.79 1.06.79 2.15v3.18c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg></a></div>
+        </article>
+        <article class="rs-card" data-groups="windows network tools" data-slug="dns-switcher">
+          <div class="card-title"><img class="product" src="/assets/icons/dns-switcher.webp" alt=""><div><h3><a href="/projects/dns-switcher/">DnsSwitcher</a></h3><span class="version">v1.6.0</span></div><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+          <p>Switch DNS profiles from the system tray, compare response times and set rules for individual domains.</p>
+          <div class="bottom"><div class="tags"><span>Windows</span><span>C#</span><span>.NET</span></div><a class="repo" href="https://github.com/Regstar2/dns-switcher" aria-label="DnsSwitcher — GitHub"><svg class="i git" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.2-3.11-.12-.29-.52-1.47.11-3.07 0 0 .99-.32 3.19 1.19a11 11 0 0 1 5.81 0c2.21-1.51 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.71 5.44-5.29 5.73.42.36.79 1.06.79 2.15v3.18c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg></a></div>
+        </article>
+        <article class="rs-card" data-groups="android network" data-slug="white-list-checker">
+          <div class="card-title"><img class="product" src="/assets/icons/white-list-checker.webp" alt=""><div><h3><a href="/projects/white-list-checker/">WhiteListChecker</a></h3><span class="version">v1.0.4</span></div><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+          <p>Compare DNS and HTTPS checks on mobile data and track changes in network availability over time.</p>
+          <div class="bottom"><div class="tags"><span>Android</span><span>Kotlin</span><span>Compose</span></div><a class="repo" href="https://github.com/Regstar2/white-list-checker" aria-label="WhiteListChecker — GitHub"><svg class="i git" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.2-3.11-.12-.29-.52-1.47.11-3.07 0 0 .99-.32 3.19 1.19a11 11 0 0 1 5.81 0c2.21-1.51 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.71 5.44-5.29 5.73.42.36.79 1.06.79 2.15v3.18c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg></a></div>
+        </article>
+        <article class="rs-card" data-groups="android tools" data-slug="notify-mark">
+          <div class="card-title"><img class="product" src="/assets/icons/notify-mark.webp" alt=""><div><h3><a href="/projects/notify-mark/">NotifyMark</a></h3><span class="version">v0.12.0-beta.2</span></div><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+          <p>Turn Markdown tasks into local reminders and mark them complete right from a notification.</p>
+          <div class="bottom"><div class="tags"><span>Android</span><span>Java</span><span>Markdown</span></div><a class="repo" href="https://github.com/Regstar2/notify-mark" aria-label="NotifyMark — GitHub"><svg class="i git" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.2-3.11-.12-.29-.52-1.47.11-3.07 0 0 .99-.32 3.19 1.19a11 11 0 0 1 5.81 0c2.21-1.51 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.71 5.44-5.29 5.73.42.36.79 1.06.79 2.15v3.18c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg></a></div>
+        </article>
+        <article class="rs-card" data-groups="windows tools" data-slug="windows-iso-builder">
+          <div class="card-title"><img class="product" src="/assets/icons/windows-iso-builder.svg" alt=""><div><h3><a href="/projects/windows-iso-builder/">Windows ISO Builder</a></h3><span class="version">v1.1.0-rc.1</span></div><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+          <p>Build a Windows 10 or 11 ISO from UUP dump with your choice of language, edition and image format.</p>
+          <div class="bottom"><div class="tags"><span>Windows</span><span>PowerShell</span><span>.NET</span></div><a class="repo" href="https://github.com/Regstar2/windows-iso-builder" aria-label="Windows ISO Builder — GitHub"><svg class="i git" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.2-3.11-.12-.29-.52-1.47.11-3.07 0 0 .99-.32 3.19 1.19a11 11 0 0 1 5.81 0c2.21-1.51 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.71 5.44-5.29 5.73.42.36.79 1.06.79 2.15v3.18c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg></a></div>
+        </article>
+        <article class="rs-card" data-groups="android network" data-slug="telegram-wsp">
+          <div class="card-title"><img class="product" src="/assets/icons/telegram-wsp.webp" alt=""><div><h3><a href="/projects/telegram-wsp/">Telegram-WSP</a></h3><span class="version">v13.4.6-wsp.6</span></div><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+          <p>An unofficial Telegram client with TgWsProxy built in. No separate proxy app is needed.</p>
+          <div class="bottom"><div class="tags"><span>Android</span><span>Java</span><span>Go</span></div><a class="repo" href="https://github.com/Regstar2/telegram-wsp" aria-label="Telegram-WSP — GitHub"><svg class="i git" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.2-3.11-.12-.29-.52-1.47.11-3.07 0 0 .99-.32 3.19 1.19a11 11 0 0 1 5.81 0c2.21-1.51 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.71 5.44-5.29 5.73.42.36.79 1.06.79 2.15v3.18c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg></a></div>
+        </article>
+        <article class="rs-card" data-groups="windows tools" data-slug="music-ark">
+          <div class="card-title"><img class="product" src="/assets/icons/music-ark.webp" alt=""><div><h3><a href="/projects/music-ark/">MusicArk</a></h3><span class="version">v1.0.0</span></div><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+          <p>Compare local music with your Yandex Music library, find missing tracks and restore metadata.</p>
+          <div class="bottom"><div class="tags"><span>Windows</span><span>Flutter</span><span>Python</span></div><a class="repo" href="https://github.com/Regstar2/music-ark" aria-label="MusicArk — GitHub"><svg class="i git" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.2-3.11-.12-.29-.52-1.47.11-3.07 0 0 .99-.32 3.19 1.19a11 11 0 0 1 5.81 0c2.21-1.51 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.71 5.44-5.29 5.73.42.36.79 1.06.79 2.15v3.18c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg></a></div>
+        </article>
+        <article class="rs-card" data-groups="web creative" data-slug="escia">
+          <div class="card-title"><span class="product glyph"><svg class="i escia" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5l7-3 6 3 7-3v17l-7 3-6-3-7 3zM9 2v17M15 5v17"/></svg></span><div><h3><a href="/projects/escia/">Escia</a></h3><span class="version">Prototype</span></div><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+          <p>Explore Asteran in a fantasy atlas with two map views, a searchable encyclopedia and campaign chronicles.</p>
+          <div class="bottom"><div class="tags"><span>Web</span><span>JavaScript</span><span>HTML</span></div><a class="repo" href="https://github.com/Regstar2/escia" aria-label="Escia — GitHub"><svg class="i git" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.2-3.11-.12-.29-.52-1.47.11-3.07 0 0 .99-.32 3.19 1.19a11 11 0 0 1 5.81 0c2.21-1.51 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.71 5.44-5.29 5.73.42.36.79 1.06.79 2.15v3.18c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg></a></div>
+        </article>
+        <article class="rs-card" data-groups="windows network" data-slug="pwdtt">
+          <div class="card-title"><img class="product" src="/assets/icons/pwdtt.webp" alt=""><div><h3><a href="/projects/pwdtt/">PWDTT</a></h3><span class="version">v1.8.1</span></div><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+          <p>Manage VK TURN/DTLS tunnels, check connection logs and switch between saved servers.</p>
+          <div class="bottom"><div class="tags"><span>Windows</span><span>Go</span><span>Wails</span></div><a class="repo" href="https://github.com/Regstar2/pwdtt" aria-label="PWDTT — GitHub"><svg class="i git" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.2-3.11-.12-.29-.52-1.47.11-3.07 0 0 .99-.32 3.19 1.19a11 11 0 0 1 5.81 0c2.21-1.51 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.71 5.44-5.29 5.73.42.36.79 1.06.79 2.15v3.18c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg></a></div>
+        </article>
+        <article class="rs-card" data-groups="windows network" data-slug="wdtt-windows-home-gateway">
+          <div class="card-title"><img class="product" src="/assets/icons/wdtt-gateway.svg" alt=""><div><h3><a href="/projects/wdtt-windows-home-gateway/">WDTT Gateway</a></h3><span class="version">v1.0.0</span></div><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+          <p>Use a Windows PC as a home gateway with Docker, DNS over HTTPS and optional WARP routing.</p>
+          <div class="bottom"><div class="tags"><span>Windows</span><span>Go</span><span>Docker</span></div><a class="repo" href="https://github.com/Regstar2/wdtt-windows-home-gateway" aria-label="WDTT Gateway — GitHub"><svg class="i git" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.2-3.11-.12-.29-.52-1.47.11-3.07 0 0 .99-.32 3.19 1.19a11 11 0 0 1 5.81 0c2.21-1.51 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.71 5.44-5.29 5.73.42.36.79 1.06.79 2.15v3.18c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg></a></div>
+        </article>
+        <article class="rs-card" data-groups="android creative" data-slug="text-quest-anthology">
+          <div class="card-title"><img class="product" src="/assets/icons/text-quest-anthology.webp" alt=""><div><h3><a href="/projects/text-quest-anthology/">Text Quest Anthology</a></h3><span class="version">v0.4.0-rc.2</span></div><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+          <p>Choose your path through Zavalinka, a short interactive horror story with multiple endings.</p>
+          <div class="bottom"><div class="tags"><span>Android</span><span>React Native</span><span>Ink</span></div><a class="repo" href="https://github.com/Regstar2/text-quest-anthology" aria-label="Text Quest Anthology — GitHub"><svg class="i git" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.2-3.11-.12-.29-.52-1.47.11-3.07 0 0 .99-.32 3.19 1.19a11 11 0 0 1 5.81 0c2.21-1.51 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.71 5.44-5.29 5.73.42.36.79 1.06.79 2.15v3.18c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg></a></div>
+        </article>
+        <article class="rs-card" data-groups="android network tools" data-slug="tgwsproxy-core">
+          <div class="card-title"><span class="product glyph"><svg class="i tgwsproxy-core" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6h12v12H6zM9 9h6v6H9zM9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4"/></svg></span><div><h3><a href="/projects/tgwsproxy-core/">TgWsProxy Core</a></h3><span class="version">Prototype</span></div><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+          <p>An Android library that separates the Telegram proxy engine from the host app’s interface.</p>
+          <div class="bottom"><div class="tags"><span>Android</span><span>Go</span><span>AAR</span></div><a class="repo" href="https://github.com/Regstar2/tgwsproxy-core" aria-label="TgWsProxy Core — GitHub"><svg class="i git" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.2-3.11-.12-.29-.52-1.47.11-3.07 0 0 .99-.32 3.19 1.19a11 11 0 0 1 5.81 0c2.21-1.51 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.71 5.44-5.29 5.73.42.36.79 1.06.79 2.15v3.18c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg></a></div>
+        </article>
+        <article class="rs-card" data-groups="android network" data-slug="tg-ws-proxy-android-play">
+          <div class="card-title"><span class="product glyph"><svg class="i tg-ws-proxy-android-play" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3l16 9-16 9zM5 3l12 11M5 21l12-11"/></svg></span><div><h3><a href="/projects/tg-ws-proxy-android-play/">TgWsProxy Play</a></h3><span class="version">Source code</span></div><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+          <p>The separate Google Play edition of TgWsProxy Android, with its own source repository.</p>
+          <div class="bottom"><div class="tags"><span>Android</span><span>Kotlin</span><span>Go</span></div><a class="repo" href="https://github.com/Regstar2/tg-ws-proxy-android-play" aria-label="TgWsProxy Play — GitHub"><svg class="i git" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.2-3.11-.12-.29-.52-1.47.11-3.07 0 0 .99-.32 3.19 1.19a11 11 0 0 1 5.81 0c2.21-1.51 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.71 5.44-5.29 5.73.42.36.79 1.06.79 2.15v3.18c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg></a></div>
+        </article>
+        <article class="rs-card" data-groups="creative" data-slug="3d-models">
+          <div class="card-title"><span class="product glyph"><svg class="i 3d-models" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 7v10l9 5 9-5V7zM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5"/></svg></span><div><h3><a href="/projects/3d-models/">3D Models</a></h3><span class="version">Planning</span></div><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+          <p>A planned library of modular building parts for Blender, starting with a five-storey apartment block.</p>
+          <div class="bottom"><div class="tags"><span>Blender</span><span>3D</span></div><a class="repo" href="https://github.com/Regstar2/3d-models" aria-label="3D Models — GitHub"><svg class="i git" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.2-3.11-.12-.29-.52-1.47.11-3.07 0 0 .99-.32 3.19 1.19a11 11 0 0 1 5.81 0c2.21-1.51 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.71 5.44-5.29 5.73.42.36.79 1.06.79 2.15v3.18c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg></a></div>
+        </article>
       </div>
+      <div hidden class="empty"><h3>No matching projects</h3><button class="rs-button rs-button--tertiary" data-clear>Clear search and filters</button></div>
     </section>
-
-    <section id="projects" class="projects-section section-shell" aria-labelledby="projects-title">
-      <div class="section-heading projects-heading">
-        <div>
-          <p class="code-label">&gt; projects</p>
-          <h2 id="projects-title">Featured projects</h2>
-        </div>
-      </div>
-
-      <div class="project-grid">
-        <article class="project-card">
-          <div class="project-topline">
-            <img class="project-icon" src="./assets/projects/dns-switcher.ico" alt="DnsSwitcher icon">
-            <span class="status status-stable">Stable</span>
-          </div>
-          <h3><a href="./projects/dns-switcher/">DnsSwitcher</a></h3>
-          <p>Windows DNS manager with tray UI, diagnostics, failover and Split DNS.</p>
-          <div class="project-tags"><span>Windows</span><span>C#</span><span>.NET</span></div>
-          <div class="project-links">
-            <a href="./projects/dns-switcher/">Project page →</a>
-            <a href="https://github.com/Regstar2/dns-switcher" target="_blank" rel="noreferrer">GitHub ↗</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-topline">
-            <img class="project-icon" src="./assets/projects/white-list-checker.png" alt="WhiteListChecker icon">
-            <span class="status status-stable">Stable</span>
-          </div>
-          <h3><a href="./projects/white-list-checker/">WhiteListChecker</a></h3>
-          <p>Android network diagnostics with DNS/HTTPS checks, monitoring and notifications.</p>
-          <div class="project-tags"><span>Android</span><span>Kotlin</span><span>Compose</span></div>
-          <div class="project-links">
-            <a href="./projects/white-list-checker/">Project page →</a>
-            <a href="https://github.com/Regstar2/white-list-checker" target="_blank" rel="noreferrer">GitHub ↗</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-topline">
-            <img class="project-icon" src="./assets/projects/wdtt-gateway.svg" alt="WDTT Gateway icon">
-            <span class="status status-stable">Stable</span>
-          </div>
-          <h3><a href="./projects/wdtt-windows-home-gateway/">WDTT Gateway</a></h3>
-          <p>Windows home gateway with Docker, Direct/DNS/WARP modes and diagnostics.</p>
-          <div class="project-tags"><span>Windows</span><span>Go</span><span>Docker</span></div>
-          <div class="project-links">
-            <a href="./projects/wdtt-windows-home-gateway/">Project page →</a>
-            <a href="https://github.com/Regstar2/wdtt-windows-home-gateway" target="_blank" rel="noreferrer">GitHub ↗</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-topline">
-            <img class="project-icon" src="./assets/projects/tg-ws-proxy-android.png" alt="TgWsProxy Android icon">
-            <span class="status status-stable">Stable</span>
-          </div>
-          <h3><a href="./projects/tg-ws-proxy-android/">TgWsProxy Android</a></h3>
-          <p>Local Telegram proxy with MTProto/SOCKS5 frontends and Cloudflare/direct/TCP routing.</p>
-          <div class="project-tags"><span>Android</span><span>Kotlin</span><span>Go</span></div>
-          <div class="project-links">
-            <a href="./projects/tg-ws-proxy-android/">Project page →</a>
-            <a href="https://github.com/Regstar2/tg-ws-proxy-android" target="_blank" rel="noreferrer">GitHub ↗</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-topline">
-            <img class="project-icon" src="https://raw.githubusercontent.com/Regstar2/telegram-wsp/main/integration/branding/res/drawable-nodpi/tgwsproxy_launcher_source.png" alt="Telegram-WSP icon">
-            <span class="status status-stable">Stable</span>
-          </div>
-          <h3><a href="./projects/telegram-wsp/">Telegram-WSP</a></h3>
-          <p>Unofficial Telegram Android fork with built-in TgWsProxy, minimal upstream changes and automated signed releases.</p>
-          <div class="project-tags"><span>Maintained fork</span><span>Android</span><span>Kotlin</span><span>Go</span></div>
-          <div class="project-links">
-            <a href="./projects/telegram-wsp/">Project page →</a>
-            <a href="https://github.com/Regstar2/telegram-wsp" target="_blank" rel="noreferrer">GitHub ↗</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-topline">
-            <img class="project-icon" src="./assets/projects/windows-iso-builder.svg" alt="Windows ISO Builder icon">
-            <span class="status status-stable">Stable</span>
-          </div>
-          <h3><a href="./projects/windows-iso-builder/">Windows ISO Builder</a></h3>
-          <p>Windows 10/11 ISO builder with GUI/CLI, UUP dump catalog, WIM/ESD and proxy support.</p>
-          <div class="project-tags"><span>Windows</span><span>PowerShell</span><span>.NET</span></div>
-          <div class="project-links"><a href="./projects/windows-iso-builder/">Project page →</a><a href="https://github.com/Regstar2/windows-iso-builder" target="_blank" rel="noreferrer">GitHub ↗</a></div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-topline">
-            <img class="project-icon" src="./assets/projects/music-ark.png" alt="MusicArk icon">
-            <span class="status status-stable">Stable</span>
-          </div>
-          <h3><a href="./projects/music-ark/">MusicArk</a></h3>
-          <p>Windows music library manager with Yandex Music sync, metadata, downloads and collection recovery.</p>
-          <div class="project-tags"><span>Windows</span><span>Flutter</span><span>Python</span></div>
-          <div class="project-links">
-            <a href="./projects/music-ark/">Project page →</a>
-            <a href="https://github.com/Regstar2/music-ark" target="_blank" rel="noreferrer">GitHub ↗</a>
-          </div>
-        </article>
-
-
-        <article class="project-card">
-          <div class="project-topline">
-            <img class="project-icon" src="https://raw.githubusercontent.com/Regstar2/notify-mark/main/docs/assets/icon-transparent.png" alt="NotifyMark icon">
-            <span class="status status-beta">Beta</span>
-          </div>
-          <h3><a href="./projects/notify-mark/">NotifyMark</a></h3>
-          <p>Android app for local reminders from Markdown tasks, with recurring tasks, calendar, notifications and Markdown write-back.</p>
-          <div class="project-tags"><span>Android</span><span>Java</span><span>Markdown</span><span>SAF</span></div>
-          <div class="project-links">
-            <a href="./projects/notify-mark/">Project page →</a>
-            <a href="https://github.com/Regstar2/notify-mark" target="_blank" rel="noreferrer">GitHub ↗</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-topline">
-            <img class="project-icon" src="https://raw.githubusercontent.com/Regstar2/text-quest-anthology/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="Text Quest Anthology icon">
-            <span class="status status-beta">MVP</span>
-          </div>
-          <h3><a href="./projects/text-quest-anthology/">Text Quest Anthology</a></h3>
-          <p>Interactive horror stories for Android. Explore Zavalinka through branching choices, local saves and multiple endings.</p>
-          <div class="project-tags"><span>Android</span><span>React Native</span><span>TypeScript</span><span>Ink</span></div>
-          <div class="project-links">
-            <a href="./projects/text-quest-anthology/">Project page →</a>
-            <a href="https://github.com/Regstar2/text-quest-anthology" target="_blank" rel="noreferrer">GitHub ↗</a>
-          </div>
-        </article>
-
-
-
-        <article class="project-card">
-          <div class="project-topline">
-            <img class="project-icon" src="https://raw.githubusercontent.com/Regstar2/pwdtt/main/docs/assets/logo.png" alt="PWDTT icon">
-            <span class="status status-stable">Stable</span>
-          </div>
-          <h3><a href="./projects/pwdtt/">PWDTT</a></h3>
-          <p>Maintained PWDTT fork with VK TURN/DTLS tunneling, diagnostics, VK hash management and Windows reliability improvements.</p>
-          <div class="project-tags"><span>Maintained fork</span><span>Windows</span><span>Go</span><span>Wails</span></div>
-          <div class="project-links"><a href="./projects/pwdtt/">Project page →</a><a href="https://github.com/Regstar2/pwdtt" target="_blank" rel="noreferrer">GitHub ↗</a></div>
-        </article>
-
-      </div>
-    </section>
-
-    <section id="contact" class="contact-section section-shell" aria-labelledby="contact-title">
-      <div class="contact-card">
-        <div class="contact-copy">
-          <p class="code-label">&gt; contact</p>
-          <h2 id="contact-title">Contact</h2>
-          <p>Questions, collaboration, or anything that does not belong in a public project issue.</p>
-        </div>
-        <div class="contact-actions">
-          <a class="contact-link" href="https://mail.google.com/mail/?view=cm&fs=1&to=regstar02@gmail.com" target="_blank" rel="noreferrer">
-            <span>Email</span>
-            <strong>regstar02@gmail.com</strong>
-          </a>
-          <a class="contact-link" href="https://github.com/Regstar2" target="_blank" rel="noreferrer">
-            <span>GitHub</span>
-            <strong>@Regstar2 ↗</strong>
-          </a>
-        </div>
-      </div>
+    <section id="stack"><h2>Tech stack</h2><ul><li><img width="28" height="28" loading="lazy" src="/assets/stack/python.svg" alt="">Python</li><li><img width="28" height="28" loading="lazy" src="/assets/stack/java.svg" alt="">Java</li><li><img width="28" height="28" loading="lazy" src="/assets/stack/csharp.svg" alt="">C#</li><li><img width="28" height="28" loading="lazy" src="/assets/stack/go.svg" alt="">Go</li><li><img width="28" height="28" loading="lazy" src="/assets/stack/kotlin.svg" alt="">Kotlin</li><li><img width="28" height="28" loading="lazy" src="/assets/stack/dotnet.svg" alt="">.NET</li><li><img width="28" height="28" loading="lazy" src="/assets/stack/android.svg" alt="">Android</li><li><img width="28" height="28" loading="lazy" src="/assets/stack/docker.svg" alt="">Docker</li><li><img width="28" height="28" loading="lazy" src="/assets/stack/vscode.svg" alt="">VS Code</li><li><img width="28" height="28" loading="lazy" src="/assets/stack/git.svg" alt="">Git</li><li><img width="28" height="28" loading="lazy" src="/assets/stack/powershell.svg" alt="">PowerShell</li></ul></section>
+    <section id="contact"><div><h2>Contact</h2>
+      <p>Have a question or a project in mind? Send me an email.</p>
+      <div class="actions"><a class="rs-button rs-button--primary" href="mailto:regstar02@gmail.com"><svg class="i mail" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v14H3z M3 6l9 7 9-7"/></svg>regstar02@gmail.com</a><a class="rs-button rs-button--secondary" href="https://github.com/Regstar2"><svg class="i git" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.2-3.11-.12-.29-.52-1.47.11-3.07 0 0 .99-.32 3.19 1.19a11 11 0 0 1 5.81 0c2.21-1.51 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.71 5.44-5.29 5.73.42.36.79 1.06.79 2.15v3.18c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>Regstar2<svg class="i open" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></div>
+      <div class="cats"><img src="/assets/profile/cat.jpg" alt="" loading="lazy"><img src="/assets/profile/photo.jpg" alt="" loading="lazy"></div>
     </section>
   </main>
-
-  <footer class="site-footer section-shell">
-    <span>Regstar</span>
-    <div class="footer-contacts" aria-label="Contacts">
-      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=regstar02@gmail.com" target="_blank" rel="noreferrer">regstar02@gmail.com</a>
-      <a href="https://github.com/Regstar2" target="_blank" rel="noreferrer">github.com/Regstar2</a>
-    </div>
-  </footer>
-
-  <button class="skeleton-trigger" type="button" aria-label="Open easter egg" data-skeleton-open>☠</button>
+  <footer class="wrap">
+    <span>© 2026 Regstar</span>
+    <a href="mailto:regstar02@gmail.com">regstar02@gmail.com</a>
+    <a href="https://github.com/Regstar2">GitHub <svg class="i open" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    <button class="skeleton-trigger" type="button" aria-label="Open easter egg" data-skeleton-open>☠</button>
 
   <dialog class="skeleton-dialog" data-skeleton-dialog aria-label="Easter egg">
     <button class="skeleton-close" type="button" aria-label="Close" data-skeleton-close>×</button>
@@ -324,5 +196,6 @@
                                |!|                           |!|0|!\                         
 </pre>
   </dialog>
+  </footer>
 </body>
 </html>

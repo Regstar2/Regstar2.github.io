@@ -1,0 +1,70 @@
+/* Regstar Web components. All colors, geometry and spacing use generated --rs-* variables. */
+.rs-root{font-family:var(--rs-font);color:var(--rs-text);background:var(--rs-background);font-size:var(--rs-type-body-size);line-height:var(--rs-type-body-line);font-weight:var(--rs-type-body-weight)}
+.rs-root *{box-sizing:border-box}
+.rs-root button,.rs-root input,.rs-root textarea,.rs-root select{font:inherit}
+.rs-root :where(button,input,textarea,select,a,[tabindex]):focus-visible{outline:var(--rs-focus-width) solid var(--rs-primary);outline-offset:2px}
+.rs-root :where(button,input,select,textarea):disabled{cursor:not-allowed}
+.rs-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:var(--rs-button-min-height);padding:8px 16px;border:1px solid transparent;border-radius:var(--rs-radius);font-size:var(--rs-type-button-size);line-height:var(--rs-type-button-line);font-weight:var(--rs-type-button-weight);color:var(--rs-text);background:transparent;text-align:center;cursor:pointer;max-width:100%;white-space:normal}
+.rs-button--primary{color:var(--rs-on-primary);background:var(--rs-primary)}
+.rs-button--primary:hover:not(:disabled){background:color-mix(in srgb,var(--rs-primary) 92%,var(--rs-hover-accent) 8%)}
+.rs-button--primary:active:not(:disabled){background:color-mix(in srgb,var(--rs-primary) 88%,var(--rs-pressed-accent) 12%)}
+.rs-button--secondary{background:var(--rs-surface);border-color:var(--rs-control-border)}
+.rs-button--secondary:hover:not(:disabled),.rs-button--neutral:hover:not(:disabled){background:color-mix(in srgb,var(--rs-surface) 92%,var(--rs-hover-neutral) 8%)}
+.rs-button--tertiary{color:var(--rs-primary)}
+.rs-button--neutral{color:var(--rs-text)}
+.rs-button--destructive{color:var(--rs-error)}
+.rs-button--support{color:var(--rs-support)}
+.rs-button--tertiary:hover:not(:disabled),.rs-button--destructive:hover:not(:disabled),.rs-button--support:hover:not(:disabled){text-decoration:underline}
+.rs-button:disabled{color:var(--rs-disabled-text);background:var(--rs-disabled-surface);border-color:transparent;cursor:not-allowed}
+.rs-card{border-radius:var(--rs-radius-lg);padding:var(--rs-card-padding);background:var(--rs-surface);color:var(--rs-text)}
+.rs-card__title{margin:0 0 12px;font-size:var(--rs-type-card-title-size);line-height:var(--rs-type-card-title-line);font-weight:var(--rs-type-card-title-weight)}
+.rs-field{display:grid;gap:8px;min-width:0}
+.rs-field__label{font-size:var(--rs-type-button-size);line-height:var(--rs-type-button-line);font-weight:var(--rs-type-button-weight)}
+.rs-input{width:100%;min-width:0;min-height:var(--rs-input-min-height);padding:8px 12px;border:1px solid var(--rs-control-border);border-radius:var(--rs-radius);background:var(--rs-surface);color:var(--rs-text)}
+.rs-input::placeholder{color:var(--rs-text-secondary)}
+.rs-input:focus-visible{outline:var(--rs-focus-width) solid var(--rs-primary);outline-offset:2px}
+.rs-input[aria-invalid="true"]{border-color:var(--rs-error)}
+.rs-field__hint{font-size:var(--rs-type-caption-size);line-height:var(--rs-type-caption-line);color:var(--rs-text-secondary)}
+.rs-field__error{font-size:var(--rs-type-caption-size);line-height:var(--rs-type-caption-line);color:var(--rs-error)}
+.rs-input:disabled{background:var(--rs-disabled-surface);color:var(--rs-disabled-text)}
+.rs-tabs{display:flex;gap:4px;border-bottom:1px solid var(--rs-border);overflow-x:auto}
+.rs-tab{min-height:var(--rs-tab-min-height);border:0;border-bottom:2px solid transparent;padding:8px 12px;border-radius:var(--rs-radius-sm) var(--rs-radius-sm) 0 0;background:transparent;color:var(--rs-text-secondary);font-size:var(--rs-type-tab-size);font-weight:var(--rs-type-tab-weight);line-height:var(--rs-type-tab-line);cursor:pointer}
+.rs-tab[aria-selected="true"]{border-bottom-color:var(--rs-primary);color:var(--rs-text)}
+.rs-tab:hover:not([aria-selected="true"]){background:color-mix(in srgb,var(--rs-surface) 92%,var(--rs-hover-neutral) 8%)}
+.rs-tabpanel{padding-top:16px}
+.rs-message{display:flex;align-items:flex-start;gap:12px;padding:12px;border-radius:var(--rs-radius);background:var(--rs-surface);color:var(--rs-text)}
+.rs-message__symbol{flex:0 0 20px;text-align:center;font-weight:700}
+.rs-message--success .rs-message__symbol{color:var(--rs-success)}
+.rs-message--warning .rs-message__symbol{color:var(--rs-warning)}
+.rs-message--error .rs-message__symbol{color:var(--rs-error)}
+.rs-message--info .rs-message__symbol{color:var(--rs-text-secondary)}
+.rs-message__title{display:block;font-weight:600}
+.rs-message__details{margin:4px 0 0;color:var(--rs-text-secondary);font-size:var(--rs-type-caption-size);line-height:var(--rs-type-caption-line)}
+.rs-nav{display:grid;gap:4px}
+.rs-nav__item{display:flex;align-items:center;gap:12px;width:100%;min-height:var(--rs-row-min-height);padding:8px 12px;border:0;border-left:3px solid transparent;border-radius:var(--rs-radius);background:transparent;color:var(--rs-text-secondary);text-align:left;font-size:var(--rs-type-navigation-size);font-weight:var(--rs-type-navigation-weight);cursor:pointer}
+.rs-nav__item[aria-current="page"]{border-left-color:var(--rs-primary);color:var(--rs-text);background:color-mix(in srgb,var(--rs-surface) 88%,var(--rs-primary) 12%)}
+.rs-nav__item:hover:not([aria-current="page"]){background:color-mix(in srgb,var(--rs-surface) 92%,var(--rs-hover-neutral) 8%);color:var(--rs-text)}
+.rs-checkbox{display:inline-flex;align-items:center;min-height:44px;gap:12px;cursor:pointer}
+.rs-checkbox input{width:20px;height:20px;accent-color:var(--rs-primary)}
+@media (pointer:coarse){.rs-root .rs-button,.rs-root .rs-nav__item,.rs-root .rs-tab,.rs-root .rs-checkbox{min-height:48px}}
+@media (prefers-reduced-motion:reduce){.rs-root *{transition:none!important;animation:none!important}}
+@media (forced-colors:active){.rs-button,.rs-input,.rs-nav__item[aria-current="page"]{border:1px solid ButtonBorder}.rs-tab[aria-selected="true"]{border-bottom-color:Highlight}}
+
+
+/* Model actual selected/pressed surfaces and keep neutral foregrounds where
+   state composition would reduce contrast. Windows inherits these Web rules. */
+.rs-nav__item:not([aria-current="page"]):active{
+  background:color-mix(in srgb,var(--rs-surface) 88%,var(--rs-hover-neutral) 12%);
+  color:var(--rs-text)
+}
+.rs-nav__item[aria-current="page"]:hover{
+  background:color-mix(in srgb,color-mix(in srgb,var(--rs-surface) 88%,var(--rs-primary) 12%) 92%,var(--rs-hover-neutral) 8%)
+}
+.rs-nav__item[aria-current="page"]:active{
+  background:color-mix(in srgb,color-mix(in srgb,var(--rs-surface) 88%,var(--rs-primary) 12%) 88%,var(--rs-hover-neutral) 12%);
+  border-left-color:light-dark(var(--rs-text),var(--rs-primary))
+}
+.rs-tab:active:not([aria-selected="true"]){color:var(--rs-text)}
+@media (forced-colors:active){
+ .rs-nav__item[aria-current="page"]:active{border-left-color:Highlight}
+}

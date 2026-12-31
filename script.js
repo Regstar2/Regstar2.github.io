@@ -116,7 +116,7 @@ if (search) {
     });
     filters.forEach(btn => btn.setAttribute('aria-pressed', String(btn.dataset.filter === group)));
     count.textContent = matches;
-    status.textContent = (russian ? 'Найдено проектов — ' : 'Matching projects — ') + matches;
+    status.textContent = (russian ? 'Найдено проектов · ' : 'Matching projects · ') + matches;
     empty.hidden = matches !== 0;
 
     const url = new URL(location.href);

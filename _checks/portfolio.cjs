@@ -44,11 +44,25 @@ async function test(browser) {
       await page.locator('[data-theme]').click();
       assert.equal(await page.evaluate(() => getComputedStyle(document.body).fontFamily.split(',')[0]), 'Inter');
     }
+    assert.equal(await page.locator('a svg.open, a svg.arrow, .card-title svg.arrow').count(), 0, url);
+    if (url === '/' || url === '/ru/') {
+      assert.equal(await page.textContent('.hero h1'), 'Regstar');
+      assert.equal(await page.textContent('.count'), '11');
+      assert.equal(await page.locator('[data-slug]').count(), 11);
+      assert.equal(await page.locator('#stack li').count(), 11);
+    }
     await page.evaluate(() => document.querySelectorAll('details').forEach(d => d.open = true));
     for (const width of [320, 390, 768, 1024, 1440]) {
       await page.setViewportSize({width, height: 900});
       const overflow = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
       if (overflow) errors.push({url, width, overflow});
+      if (url === '/' || url === '/ru/') {
+        const tech = await page.locator('#stack li').evaluateAll(items => items.map(item => ({
+          top: item.offsetTop, clipped: item.scrollWidth > item.clientWidth + 1
+        })));
+        if (width >= 1024) assert.equal(new Set(tech.map(x => x.top)).size, 1, url + width);
+        assert.ok(!tech.some(item => item.clipped), url + width);
+      }
     }
   }
   console.log(urls.length, 'pages, five screen widths');
@@ -72,7 +86,7 @@ async function test(browser) {
     assert.equal(await visible.count(), 1);
     await page.fill('input','no-such-item');
     await page.click('[data-clear]');
-    assert.equal(await visible.count(), 15);
+    assert.equal(await visible.count(), 11);
     await page.click('[data-skeleton-open]');
     assert.ok(await page.isVisible('dialog'));
     await page.keyboard.press('Escape');

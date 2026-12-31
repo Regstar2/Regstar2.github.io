@@ -26,7 +26,6 @@ h3 { font-size:var(--rs-type-card-title-size); line-height:var(--rs-type-card-ti
 p { color:var(--muted); line-height:1.6 }
 img { max-width:100%; display:block }
 .i { width:20px; height:20px; flex:none; vertical-align:middle }
-.open { width:16px; height:16px }
 .wrap { width:min(var(--wide),100% - 80px); margin-inline:auto }
 section,details { scroll-margin-top:24px }
 .sr,.skip:not(:focus) { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
@@ -52,11 +51,9 @@ nav a,.langs>* { display:grid; place-items:center; min-height:44px }
 .menu-toggle { display:none }
 
 .hero { display:grid; grid-template-columns:1.1fr 1fr; align-items:center; gap:48px; padding:44px 0 52px }
-.eyeline { color:var(--rs-primary); display:flex; align-items:center; gap:12px; font-weight:600; font-size:14px }
-.eyeline::before { content:''; width:28px; height:2px; background:currentColor }
+.eyeline { color:var(--rs-primary); font-weight:600; font-size:14px }
 /* The name on the cover is a wordmark, independent of UI headings. */
 .hero h1 { margin:12px 0 16px; font-size:clamp(3.25rem,6.1vw,5rem); line-height:1.05 }
-.hero h1 span { color:var(--rs-primary) }
 .lead { font-size:1rem; line-height:1.6; max-width:490px; text-wrap:pretty }
 .art { width:100%; height:auto; max-width:464px; justify-self:center }
 .actions { gap:12px; margin-top:28px; flex-wrap:wrap }
@@ -77,13 +74,9 @@ label.search { position:relative; display:block; width:272px }
 .cards article { display:flex; flex-direction:column; position:relative; border:var(--line); padding:24px 24px 16px }
 .cards article:hover,.cards article:focus-within { border-color:var(--rs-primary) }
 .card-title { gap:16px }
-.card-title .arrow { margin-left:auto; color:var(--muted) }
-.cards article:hover .arrow { color:var(--rs-primary) }
 .card-title a::after { content:''; position:absolute; inset:0; border-radius:var(--rs-radius-lg) }
 .product { flex:none; width:48px; height:48px; object-fit:contain; border-radius:var(--rs-radius) }
 [data-rs-theme=light] img[src$="/dns-switcher.webp"] { content:url(/assets/icons/dns-light.webp) }
-.glyph { display:grid; place-items:center; color:var(--rs-primary); background:var(--active) }
-.glyph svg { width:64%; height:64% }
 .version { display:block; font-size:12px; margin-top:2px; color:var(--muted); font-variant-numeric:tabular-nums }
 .cards p { margin:16px 0; flex:1 }
 .tags { gap:6px; flex-wrap:wrap }
@@ -91,8 +84,21 @@ label.search { position:relative; display:block; width:272px }
 .repo { z-index:1; position:relative; color:var(--muted); flex:none; margin-right:-8px }
 .repo:hover { background:var(--active) }
 .empty { padding:40px 0; text-align:center }
-#stack ul { padding:0; list-style:none; display:flex; flex-wrap:wrap; gap:24px 32px; margin-top:28px }
-#stack li { display:flex; gap:8px; align-items:center; font-weight:500 }
+#stack ul { padding:0; list-style:none; display:flex; flex-wrap:wrap; justify-content:space-between; gap:20px 8px; margin-top:28px }
+#stack li { display:flex; gap:8px; align-items:center; font-weight:500; white-space:nowrap }
+#stack img { width:24px; height:24px; flex:none }
+@media (max-width:1023px) {
+  #stack ul { display:grid; grid-template-columns:repeat(6,1fr) }
+}
+@media (max-width:820px) {
+  #stack ul { grid-template-columns:repeat(4,1fr) }
+}
+@media (max-width:540px) {
+  #stack ul { grid-template-columns:repeat(3,1fr) }
+}
+@media (max-width:428px) {
+  #stack ul { grid-template-columns:repeat(2,1fr) }
+}
 #contact p { margin-top:12px; font-size:16px }
 .cats { display:flex; gap:12px }
 .cats img { width:clamp(96px,12vw,144px); aspect-ratio:1; object-fit:cover; border-radius:var(--rs-radius-lg) }
@@ -141,7 +147,7 @@ footer a { padding-block:10px }
   .cards article { padding:16px 16px 12px }
   #projects,#stack,#contact { padding-block:28px 36px }
   #contact { align-items:start; flex-direction:column; gap:24px }
-  #stack ul { gap:16px 24px }
+  #stack ul { gap:16px 8px }
   footer { gap:4px 16px }
   footer span { width:100% }
   .skeleton-trigger { margin-left:auto }
@@ -154,10 +160,8 @@ footer a { padding-block:10px }
 @media(max-width:380px) {
   .wrap { width:calc(100% - 32px) }
   .actions .rs-button { padding-inline:10px; gap:6px }
-  .hero .actions .open { display:none }
   .card-title { gap:10px }
   .card-title h3 { font-size:16px }
-  .card-title .arrow { width:16px }
   .brand { font-size:16px }
 }
 @media(forced-colors:active) {

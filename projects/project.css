@@ -4,7 +4,7 @@
 .intro h1 { margin:12px 0 }
 .intro .lead { max-width:680px }
 main section { padding-block:32px; border-top:var(--line) }
-main h2 { font-size:24px; margin-bottom:20px }
+main h2 { font-size:var(--rs-type-section-heading-size); font-weight:600; margin-bottom:20px }
 .summary { display:grid; grid-template-columns:1.2fr 1fr; gap:48px }
 .summary section:only-child { grid-column:1/-1 }
 .summary p { max-width:76ch; font-size:16px }
@@ -13,7 +13,7 @@ main p+p { margin-top:12px }
 .package+.package { margin-top:12px }
 .package a,.detail-body a,.gallery a:hover { color:var(--rs-primary) }
 .package a { display:inline-block; padding-block:4px; font-weight:600 }
-.package time { display:block; color:var(--muted); font-size:13px }
+.package time { display:block; color:var(--muted); font-size:12px }
 .package details a { display:block; font-weight:400; padding:10px 0 }
 .package a:hover,.detail-body a:hover { text-decoration:underline }
 details { border-bottom:var(--line) }
@@ -29,7 +29,7 @@ details[open] summary::after { content:'−' }
 .gallery a { display:flex; flex-direction:column; align-items:center; border:var(--line); background:var(--rs-surface); border-radius:var(--rs-radius); padding:8px; gap:12px }
 .gallery img { width:100%; aspect-ratio:16/10; object-fit:contain; border-radius:var(--rs-radius-sm) }
 .android img { aspect-ratio:9/18; max-height:340px }
-.gallery span { font-size:13px; text-align:center; padding-bottom:4px }
+.gallery span { font-size:12px; text-align:center; padding-bottom:4px }
 .detail-body { padding:4px 0 24px; display:grid; gap:16px }
 .detail-body h2,.detail-body h3 { font-size:16px; margin:0 0 8px; letter-spacing:normal }
 .detail-body p,.detail-body li { max-width:84ch; line-height:1.65 }
@@ -48,7 +48,7 @@ aside { margin-top:16px }
   .summary { grid-template-columns:1fr; gap:0 }
   .intro { flex-direction:column; gap:16px; padding-bottom:28px }
   .intro .product { width:72px; height:72px }
-  .intro h1 { font-size:clamp(26px,7vw,36px) }
+  .intro h1 { font-size:var(--rs-type-page-heading-size) }
   .back { margin:16px 0 }
   main section { padding-block:24px }
   .gallery,.gallery.android { grid-template-columns:repeat(2,1fr); gap:8px }

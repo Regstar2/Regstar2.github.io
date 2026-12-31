@@ -56,7 +56,7 @@
       </div>
     </div>
     <div class="summary">
-      <section><h2>v13.4.6-wsp.6</h2><p>Основа этой версии — Telegram 13.4.6 (7421). Проверьте, нет ли на телефоне другой сборки с именем пакета org.telegram.messenger.web. Android блокирует обновление, если подписи не совпадают.</p><p>Если вы ещё не меняли настройку, CF Proxy использует WS на порту 80 без TLS. Для WSS на порту 443 выключите опцию отключения TLS в настройках CF Proxy.</p></section>
+      <section><h2>v13.4.6-wsp.6</h2><p>Основа этой версии — Telegram 13.4.6 (7421). Проверьте, нет ли на телефоне другой сборки с именем пакета org.telegram.messenger.web. Android блокирует обновление, если подписи не совпадают.</p><p>Если вы ещё не меняли настройку, CF Proxy использует WS на порту 80 без TLS. Для WSS на порту 443 снимите флажок режима без TLS в настройках CF Proxy.</p></section>
       <section id="release"><h2>Загрузки</h2><div class="package"><a href="https://github.com/Regstar2/telegram-wsp/releases/tag/v13.4.6-wsp.6">Релиз v13.4.6-wsp.6 <svg class="i open" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><time datetime="2026-12-20">2026-12-20</time><details><summary>Файлы (2)</summary><a href="https://github.com/Regstar2/telegram-wsp/releases/download/v13.4.6-wsp.6/SHA256SUMS.txt">SHA256SUMS.txt</a><a href="https://github.com/Regstar2/telegram-wsp/releases/download/v13.4.6-wsp.6/Telegram-WSP-release.apk">Telegram-WSP-release.apk</a></details></div></section>
     </div>
     
@@ -67,7 +67,7 @@
       </div>
       <div class="project-two-column">
         <article class="tech-panel"><h2>Прокси за штатным Telegram proxy API</h2><p class="credits-line">Telegram-WSP запускает <code>tgwsproxy-core</code> локально и настраивает <code>127.0.0.1:1443</code> через обычный proxy API Telegram. Самому Telegram не нужно знать, как реализован внешний WebSocket transport.</p></article>
-        <article class="privacy-panel"><h2>Собственные название, иконка, package и ключ подписи.</h2><p>Опубликованные требования Telegram просят сторонние приложения не использовать стандартный логотип Telegram и не выдавать себя за официальный клиент. Поэтому Telegram-WSP использует собственный брендинг и явно обозначен как неофициальный.</p><a href="https://github.com/DrKLO/Telegram#creating-your-telegram-application" target="_blank" rel="noreferrer">Требования Telegram ↗</a></article>
+        <article class="privacy-panel"><h2>Название, иконка и подпись приложения</h2><p>Опубликованные требования Telegram просят сторонние приложения не использовать стандартный логотип Telegram и не выдавать себя за официальный клиент. Поэтому Telegram-WSP использует собственный брендинг и явно обозначен как неофициальный.</p><a href="https://github.com/DrKLO/Telegram#creating-your-telegram-application" target="_blank" rel="noreferrer">Требования Telegram ↗</a></article>
       </div>
     </div></details>
       <details id="features"><summary>Основные возможности</summary><div class="detail-body"><div class="project-section-heading">
@@ -104,7 +104,7 @@
         <article class="privacy-panel"><h2>Установленное приложение следует за релизами Telegram-WSP.</h2><p>Updater читает <code>latest.json</code>, проверяет более высокий <code>versionCode</code>, скачивает APK и валидирует digest, package ID и сертификат подписи. Финальное подтверждение установки остаётся за пользователем и Android.</p><a href="https://github.com/Regstar2/telegram-wsp/blob/main/.github/workflows/upstream-sync.yml" target="_blank" rel="noreferrer">Upstream workflow ↗</a></article>
       </div>
     </div></details>
-      <details><summary>Происхождение proxy runtime</summary><div class="detail-body"><div class="project-section-heading">
+      <details><summary>История ядра прокси</summary><div class="detail-body"><div class="project-section-heading">
         <div></div>
         <p>Встроенное ядро выделено из поддерживаемого Android-форка, который происходит от Android-обёртки amurcanov и первоначального TgWsProxy runtime Flowseal.</p>
       </div>
